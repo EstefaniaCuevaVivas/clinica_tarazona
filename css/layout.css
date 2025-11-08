@@ -1,0 +1,32 @@
+/* layout.css: Contenedores, grid, flex, responsive */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  /* padding: 0 1.25rem; */
+}
+.flex {
+  display: flex;
+  gap: 1.5rem;
+}
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+@media (max-width: 900px) {
+  .flex, .grid {
+    flex-direction: column;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .container {
+    padding: 0 0.75rem;
+  }
+}
+.header, .footer {
+  width: 100%;
+  background: var(--color-white);
+  box-shadow: 0 2px 8px rgba(19,99,223,0.04);
+}
+.main {
+  min-height: 70vh;
+}

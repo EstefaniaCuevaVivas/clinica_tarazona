@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="canonical" href="/precios.html">
+    <title>Precios | Clínica Veterinaria Tarazona</title>
+    <meta name="description"
+        content="Consulta los precios de los servicios clínicos, peluquería y urgencias de Clínica Veterinaria Tarazona.">
+    <meta property="og:title" content="Precios - Clínica Veterinaria Tarazona">
+    <meta property="og:description" content="Precios de consulta, peluquería, urgencias y hospitalización en Tarazona.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.clinicatarazona.com/precios.html">
+    <meta property="og:image" content="assets/img/og-image.webp">
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/whatsapp-float.css">
+    <link rel="stylesheet" href="css/responsive-extra.css">
+</head>
+
+<body>
+    <header class="header navbar navbar-azul" role="banner">
+        <div class="container navbar-container">
+            <a href="index.html" class="navbar-logo" aria-label="Inicio Tarazona">
+                <img src="assets/img/logo clinica.jpg" alt="Logo Clínica Veterinaria Tarazona" width="90" height="90"
+                    class="logo-img">
+            </a>
+            <nav aria-label="Menú principal" class="navbar-menu">
+                <button id="hamburger" class="hamburger" aria-label="Abrir menú" aria-controls="navbar-nav"
+                    aria-expanded="false">☰</button>
+                <ul id="navbar-nav" class="navbar-nav navbar-nav-center">
+                    <li><a href="index.html">La clínica</a></li>
+                    <li><a href="servicios.html">Servicios e instalaciones</a></li>
+                    <li><a href="precios.html" class="active" aria-current="page">Precios</a></li>
+                    <li><a href="plan-clientes.html">Plan Clientes</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main container" id="main-content">
+       
+        <!-- Banner Plan Clientes -->
+        <section class="banner-plan-clientes seccion-bg-azul" style="margin:4rem 0 2.5rem 0;">
+            <div class="container"
+                style="max-width:700px;margin:0 auto;padding:1.5rem 1rem;border-radius:18px;background:#fff;box-shadow:0 2px 16px #0001;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;justify-content:space-between;">
+                <div style="flex:1;min-width:180px;">
+                    <h2 style="color:#1363DF;font-size:1.3rem;margin:0 0 0.5rem 0;">¡Hazte socio y ahorra!</h2>
+                    <p style="margin:0 0 0.5rem 0;font-size:1.05rem;color:#0B2447;">Descubre nuestro <b>Plan para
+                            Socios</b> con descuentos exclusivos en todos los servicios y productos.</p>
+                </div>
+                <div style="flex-shrink:0;">
+                    <a href="plan-clientes.html" class="btn btn-azul"
+                        style="font-size:1.1rem;padding:0.8em 2em;border-radius:8px;white-space:nowrap;">Ver
+                        ventajas</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modales para cada bloque -->
+        <div id="modal-clinicos" class="modal" tabindex="-1" aria-modal="true" role="dialog">
+            <div class="modal-content" style="max-width:600px;">
+                <button class="btn-cerrar-modal" id="cerrar-modal-clinicos" aria-label="Cerrar modal"
+                    style="position:absolute;top:18px;right:18px;font-size:1.5rem;background:none;border:none;color:#1363DF;">&times;</button>
+                <h2 class="titulo-seccion" style="font-size:1.3rem;">Servicios clínicos</h2>
+                <!-- ...existing acordeones de servicios clínicos... -->
+                <div class="acordeon bg-azul" id="acordeon-vacunas-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-vacunas-modal"
+                        id="vacunas-titulo-modal" type="button">
+                        <span>Vacunas</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-vacunas-modal" role="region"
+                        aria-labelledby="vacunas-titulo-modal" hidden>
+                        <ul class="acordeon-lista">
+                            <li>Consulta en domicilio (desplazamiento incluido) <span>30€</span></li>
+                            <li>Consulta en clínica <span>20.00€</span></li>
+                            <li>Rabia <span>25€</span></li>
+                            <li>Puppy (cartilla primovacunación incluida) <span>24€</span></li>
+                            <li>Pentavalente <span>30€</span></li>
+                            <li>Rabia + chip + pasaporte <span>70€</span></li>
+                            <li>Pentofel <span>42€</span></li>
+                            <li>Leishmaniosis Letifend (única dosis anual) <span>66€</span></li>
+                            <li>Guardian (filarosis) 0 – 10 kgrs <span>32€</span></li>
+                            <li>Guardian (filarosis) 10 – 20 kgrs <span>44€</span></li>
+                            <li>Guardian (filarosis) 20 – 30 kgrs <span>56€</span></li>
+                            <li>Guardian (filarosis) 30 – 35 kgrs <span>68€</span></li>
+                            <li>Guardian (filarosis)35 – 40 kgrs <span>79€</span></li>
+                            <li>Guardian (filarosis)40 – 45 kgrs <span>90€</span></li>
+                            <li>Tos (vacuna intranasal) <span>36€</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="acordeon bg-azul" id="acordeon-lab-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-lab-modal"
+                        id="lab-titulo-modal" type="button">
+                        <span>Laboratorio</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-lab-modal" role="region" aria-labelledby="lab-titulo-modal"
+                        hidden>
+                        <ul class="acordeon-lista">
+                            <li>Test de parvo, leuc + ifi, leishmania <span>36€</span></li>
+                            <li>Test cuatro: leishmania.dirofilaria immitis, ehrlichia canis y anaplasma
+                                <span>40€</span>
+                            </li>
+                            <li>Analítica sangre PG <span>85€</span></li>
+                            <li>Analítica sangre PG + AC leishmania <span>90€</span></li>
+                            <li>PCR +PG leishmania <span>155€</span></li>
+                            <li>Pcr <span>100€</span></li>
+                            <li>Coprologico <span>54€</span></li>
+                            <li>Cultivo + antibiograma/ fungigrama <span>100€</span></li>
+                            <li>Biopsia <span>100€</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="acordeon bg-azul" id="acordeon-doc-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-doc-modal"
+                        id="doc-titulo-modal" type="button">
+                        <span>Documentación</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-doc-modal" role="region" aria-labelledby="doc-titulo-modal"
+                        hidden>
+                        <ul class="acordeon-lista">
+                            <li>Chip <span>45€</span></li>
+                            <li>Pasaporte <span>18€</span></li>
+                            <li>Cambios de propietario (Documento naranja) <span>20€</span></li>
+                            <li>Alta chip <span>20€</span></li>
+                            <li>Certificado Oficial Veterinario <span>30€</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-peluqueria" class="modal" tabindex="-1" aria-modal="true" role="dialog">
+            <div class="modal-content" style="max-width:600px;">
+                <button class="btn-cerrar-modal" id="cerrar-modal-peluqueria" aria-label="Cerrar modal"
+                    style="position:absolute;top:18px;right:18px;font-size:1.5rem;background:none;border:none;color:#1363DF;">&times;</button>
+                <h2 class="titulo-seccion" style="font-size:1.3rem;">Servicio Peluquería</h2>
+                <div class="pelu-tarifas-horas" style="margin-bottom:1rem;">
+                    <div><strong>PELUQUERÍA 1ª HORA:</strong> <span>25€</span></div>
+                    <div><strong>PELUQUERÍA A PARTIR DE 2ª HORA:</strong> <span>15€</span></div>
+                </div>
+                <div class="acordeon bg-azul" id="acordeon-bano-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-bano-modal"
+                        id="bano-titulo-modal" type="button">
+                        <span>Baño</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-bano-modal" role="region" aria-labelledby="bano-titulo-modal"
+                        hidden>
+                        <ul class="acordeon-lista">
+                            <li>Baño de pelo corto hasta 10 kg <span>10€</span></li>
+                            <li>Baño de pelo corto de 10 a 20 kg <span>15€</span></li>
+                            <li>Baño de pelo corto de 20 a 30 kg <span>18€</span></li>
+                            <li>Baño de pelo largo hasta 10 kg <span>13€</span></li>
+                            <li>Baño de pelo largo de 10 a 15 kg <span>18€</span></li>
+                            <li>Baño de pelo largo de 20 a 30 kg <span>27€</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="acordeon bg-azul" id="acordeon-corte-bano-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-corte-bano-modal"
+                        id="corte-bano-titulo-modal" type="button">
+                        <span>Corte + Baño</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-corte-bano-modal" role="region"
+                        aria-labelledby="corte-bano-titulo-modal" hidden>
+                        <ul class="acordeon-lista">
+                            <li>Pelado + baño hasta 5 kg <span>21€</span></li>
+                            <li>Pelado + baño de 5 a 10 kg <span>23€</span></li>
+                            <li>Pelado + baño de 10 a 15 kg <span>25€</span></li>
+                            <li>Pelado + baño de 15 a 20 kg <span>27€</span></li>
+                            <li>Pelado + baño de 20 a 30 kg <span>32€</span></li>
+                            <li>Pelado de razas cocker, westy, schnauzer con baño <span>28€</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="acordeon bg-azul" id="acordeon-corte-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-corte-modal"
+                        id="corte-titulo-modal" type="button">
+                        <span>Solo Corte</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-corte-modal" role="region"
+                        aria-labelledby="corte-titulo-modal" hidden>
+                        <ul class="acordeon-lista">
+                            <li>Pelado hasta 5 kg <span>18€</span></li>
+                            <li>Pelado de 5 a 10 kg <span>20€</span></li>
+                            <li>Pelado de 10 a 15 kg <span>22€</span></li>
+                            <li>Pelado de 15 a 20 kg <span>24€</span></li>
+                            <li>Pelado de 20 a 30 kg <span>28€</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal-urgencias" class="modal" tabindex="-1" aria-modal="true" role="dialog">
+            <div class="modal-content" style="max-width:700px;">
+                <button class="btn-cerrar-modal" id="cerrar-modal-urgencias" aria-label="Cerrar modal"
+                    style="position:absolute;top:18px;right:18px;font-size:1.5rem;background:none;border:none;color:#1363DF;">&times;</button>
+                <h2 class="titulo-seccion" style="font-size:1.3rem;">Servicio Urgencias</h2>
+                <!-- ...existing acordeones y tablas de urgencias... -->
+                <div class="acordeon" id="acordeon-urg-consultas-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-urg-consultas-modal"
+                        id="urg-consultas-titulo-modal" type="button">
+                        <span>Consultas y Cuidados</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-urg-consultas-modal" role="region"
+                        aria-labelledby="urg-consultas-titulo-modal" hidden>
+                        <table class="tabla-precios">
+                            <thead>
+                                <tr>
+                                    <th>Servicio</th>
+                                    <th>Precio Normal</th>
+                                    <th>Precio Urgencias (+30%)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Consulta de urgencias DÍA</td>
+                                    <td>70,00 €</td>
+                                    <td>91,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta de urgencias NOCHE</td>
+                                    <td>90,00 €</td>
+                                    <td>117,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca GATO/PEQUEÑO</td>
+                                    <td>45,00 €</td>
+                                    <td>58,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca MEDIANO</td>
+                                    <td>55,00 €</td>
+                                    <td>71,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca GRANDE</td>
+                                    <td>65,00 €</td>
+                                    <td>84,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca 0-4 KG</td>
+                                    <td>55,00 €</td>
+                                    <td>71,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca 4-10 KG</td>
+                                    <td>65,00 €</td>
+                                    <td>84,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca 11-30 KG</td>
+                                    <td>75,00 €</td>
+                                    <td>97,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca 31-50 KG</td>
+                                    <td>85,00 €</td>
+                                    <td>110,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca >51 KG</td>
+                                    <td>105,00 €</td>
+                                    <td>136,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca DÍA</td>
+                                    <td>34,00 €</td>
+                                    <td>44,20 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta Torreblanca NOCHE</td>
+                                    <td>47,50 €</td>
+                                    <td>61,75 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Consulta de urgencia (medicación, inyección)</td>
+                                    <td>5,00 €</td>
+                                    <td>6,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>CERENIA</td>
+                                    <td>8,75 €/ml</td>
+                                    <td>11,38 €/ml</td>
+                                </tr>
+                                <tr>
+                                    <td>Medicación</td>
+                                    <td>16,50 €</td>
+                                    <td>21,45 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Sedación</td>
+                                    <td>35,00 €</td>
+                                    <td>45,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Radiografía</td>
+                                    <td>42,00 €</td>
+                                    <td>54,60 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Radiografía doble</td>
+                                    <td>48,00 €</td>
+                                    <td>62,40 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Ecografía</td>
+                                    <td>44,50 €</td>
+                                    <td>57,85 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Vendaje Robert-Jones</td>
+                                    <td>67,50 €</td>
+                                    <td>87,75 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Analítica</td>
+                                    <td>22,50 €</td>
+                                    <td>29,25 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hemograma</td>
+                                    <td>9,00 €</td>
+                                    <td>11,70 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Tira Reflotron</td>
+                                    <td>40,50 €</td>
+                                    <td>52,65 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Fluido terapia</td>
+                                    <td>88,00 €</td>
+                                    <td>114,40 €</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="acordeon" id="acordeon-urg-hosp-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-urg-hosp-modal"
+                        id="urg-hosp-titulo-modal" type="button">
+                        <span>Hospitalización y Eutanasia</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-urg-hosp-modal" role="region"
+                        aria-labelledby="urg-hosp-titulo-modal" hidden>
+                        <table class="tabla-precios">
+                            <thead>
+                                <tr>
+                                    <th>Servicio</th>
+                                    <th>Precio Normal</th>
+                                    <th>Precio Urgencias (+30%)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Hospitalización</td>
+                                    <td>130,00 €</td>
+                                    <td>169,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Fluidoterapia</td>
+                                    <td>175,00 €</td>
+                                    <td>227,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hospitalización + fluidoterapia x día</td>
+                                    <td>218,00 €</td>
+                                    <td>283,40 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Sutura de herida</td>
+                                    <td>261,00 €</td>
+                                    <td>339,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Cesárea + castración</td>
+                                    <td>292,00 €</td>
+                                    <td>379,60 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Eutanasia</td>
+                                    <td>436,00 €</td>
+                                    <td>566,80 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Incineración</td>
+                                    <td>510,00 €</td>
+                                    <td>663,00 €</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="acordeon" id="acordeon-urg-cirugias-modal">
+                    <button class="acordeon-titulo" aria-expanded="false" aria-controls="panel-urg-cirugias-modal"
+                        id="urg-cirugias-titulo-modal" type="button">
+                        <span>Cirugías</span>
+                        <span class="acordeon-simbolo" aria-hidden="true">+</span>
+                    </button>
+                    <div class="acordeon-panel" id="panel-urg-cirugias-modal" role="region"
+                        aria-labelledby="urg-cirugias-titulo-modal" hidden>
+                        <table class="tabla-precios">
+                            <thead>
+                                <tr>
+                                    <th>Servicio</th>
+                                    <th>Precio Normal</th>
+                                    <th>Precio Urgencias (+30%)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Castraciones gato</td>
+                                    <td>130,00 €</td>
+                                    <td>169,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones gata</td>
+                                    <td>218,00 €</td>
+                                    <td>283,40 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perro < 2 kg</td>
+                                    <td>146,00 €</td>
+                                    <td>189,80 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perro 2-10 kg</td>
+                                    <td>174,00 €</td>
+                                    <td>226,20 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perro 10-25 kg</td>
+                                    <td>220,00 €</td>
+                                    <td>286,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perro > 25 kg</td>
+                                    <td>264,00 €</td>
+                                    <td>343,20 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perra < 10 kg</td>
+                                    <td>261,00 €</td>
+                                    <td>339,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perra 10-20 kg</td>
+                                    <td>323,00 €</td>
+                                    <td>419,90 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perra 20-40 kg</td>
+                                    <td>367,00 €</td>
+                                    <td>477,10 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Castraciones perra > 40 kg</td>
+                                    <td>396,00 €</td>
+                                    <td>514,80 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Piometras castración + 75 €</td>
+                                    <td>174,00 €</td>
+                                    <td>226,20 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Cesárea + castración cesárea + 75 €</td>
+                                    <td>262,00 €</td>
+                                    <td>340,60 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hernia umbilical</td>
+                                    <td>261,00 €</td>
+                                    <td>339,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hernia abdominal traumática</td>
+                                    <td>292,00 €</td>
+                                    <td>379,60 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hernia inguinal</td>
+                                    <td>436,00 €</td>
+                                    <td>566,80 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hernia perianal unilateral</td>
+                                    <td>510,00 €</td>
+                                    <td>663,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hernia perianal bilateral</td>
+                                    <td>149,00 €</td>
+                                    <td>193,70 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Hernia diafragmática</td>
+                                    <td>176,00 €</td>
+                                    <td>228,80 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Cadena mamaria < 10 kg</td>
+                                    <td>261,00 €</td>
+                                    <td>339,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Tumor piel o mama pequeño</td>
+                                    <td>101,00 €</td>
+                                    <td>131,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Tumor piel o mama mediano</td>
+                                    <td>305,00 €</td>
+                                    <td>396,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Tumor piel o mama grande</td>
+                                    <td>349,00 €</td>
+                                    <td>453,70 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Enterectomía > 25 kg</td>
+                                    <td>379,00 €</td>
+                                    <td>492,70 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Cadena mamaria 10-20 kg</td>
+                                    <td>350,00 €</td>
+                                    <td>455,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Cadena mamaria 20-40 kg</td>
+                                    <td>407,00 €</td>
+                                    <td>529,10 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Amputación de dedo</td>
+                                    <td>451,00 €</td>
+                                    <td>586,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Entropión: un párpado (por ojo)</td>
+                                    <td>523,00 €</td>
+                                    <td>679,90 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Entropión: dos párpados (por ojo)</td>
+                                    <td>305,00 €</td>
+                                    <td>396,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Extracción de dientes deciduos</td>
+                                    <td>350,00 €</td>
+                                    <td>455,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Inseminación artificial (2 veces)</td>
+                                    <td>218,00 €</td>
+                                    <td>283,40 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Dilatación-torsión gástrica</td>
+                                    <td>145,00 €</td>
+                                    <td>188,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Vejiga</td>
+                                    <td>175,00 €</td>
+                                    <td>227,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Bazo</td>
+                                    <td>134,00 €</td>
+                                    <td>174,20 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Extracción ocular</td>
+                                    <td>320,00 €</td>
+                                    <td>416,00 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Laparotomía exploratoria</td>
+                                    <td>378,00 €</td>
+                                    <td>491,40 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Otohematoma</td>
+                                    <td>149,00 €</td>
+                                    <td>193,70 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Gastrotomía/enterotomía < 10 kg</td>
+                                    <td>176,00 €</td>
+                                    <td>228,80 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Gastrotomía/enterotomía 10-25 kg</td>
+                                    <td>261,00 €</td>
+                                    <td>339,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Gastrotomía/enterotomía > 25 kg</td>
+                                    <td>101,00 €</td>
+                                    <td>131,30 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Enterectomía >10 kg</td>
+                                    <td>305,00 €</td>
+                                    <td>396,50 €</td>
+                                </tr>
+                                <tr>
+                                    <td>Enterectomía 10-25 kg</td>
+                                    <td>350,00 €</td>
+                                    <td>455,00 €</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Collage interactivo de imágenes grandes -->
+        <section class="collage-precios-grande"
+            style="display:flex;gap:2.5rem;justify-content:center;align-items:center;margin:0rem 0 3rem 0;flex-wrap:wrap; height: 43vh;">
+            <!-- Servicios clínicos -->
+            <div class="collage-item" style="position:relative;cursor:pointer;flex:1;min-width:280px;max-width:400px;"
+                id="btn-modal-clinicos" tabindex="0" aria-label="Ver precios de servicios clínicos">
+                <img src="assets/img/acercamiento-al-medico-veterinario-cuidando-la-mascota.jpg"
+                    alt="Servicios clínicos"
+                    style="width:100%;height:320px;object-fit:cover;border-radius:18px;box-shadow:0 4px 24px #0002;">
+                <span
+                    style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(255,255,255,0.85);color:#1363DF;font-size:2rem;font-weight:700;padding:0.7em 1.5em;border-radius:12px;box-shadow:0 2px 16px #0001;">Servicios
+                    clínicos</span>
+            </div>
+            <!-- Servicios de peluquería (tercera imagen, ahora segunda) -->
+            <div class="collage-item" style="position:relative;cursor:pointer;flex:1;min-width:280px;max-width:400px;"
+                id="btn-modal-peluqueria" tabindex="0" aria-label="Ver precios de peluquería">
+                <img src="assets/img/retrato-de-mascota-adorable-aislado.jpg" alt="Servicio de peluquería"
+                    style="width:100%;height:320px;object-fit:cover;border-radius:18px;box-shadow:0 4px 24px #0002;">
+                <span
+                    style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(255,255,255,0.85);color:#1363DF;font-size:2rem;font-weight:700;padding:0.7em 1.5em;border-radius:12px;box-shadow:0 2px 16px #0001;">Servicios
+                    peluquería</span>
+            </div>
+            <!-- Servicios de urgencias (segunda imagen, ahora tercera) -->
+            <div class="collage-item" style="position:relative;cursor:pointer;flex:1;min-width:280px;max-width:400px;"
+                id="btn-modal-urgencias" tabindex="0" aria-label="Ver precios de urgencias">
+                <img src="assets/img/cerrar-mano-sujetando-la-pata-de-perro.jpg" alt="Servicios de urgencias"
+                    style="width:100%;height:320px;object-fit:cover;border-radius:18px;box-shadow:0 4px 24px #0002;">
+                <span
+                    style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(255,255,255,0.85);color:#1363DF;font-size:2rem;font-weight:700;padding:0.7em 1.5em;border-radius:12px;box-shadow:0 2px 16px #0001;">Servicios
+                    urgencias</span>
+            </div>
+        </section>
+
+
+
+
+    </main>
+    <footer class="footer footer-azul" role="contentinfo">
+        <div class="container footer-fg">
+            <div class="footer-fg-col">
+                <div class="footer-fg-social">
+                    <strong>Puedes encontrarnos en</strong><br>
+                    <a href="https://www.facebook.com/share/1BNmr8z2Je/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook de Clínica Veterinaria Tarazona"
+                        style="display:inline-block;margin-right:12px;vertical-align:middle;">
+                        <img src="assets/icons/facebook.svg" alt="Facebook" width="24" height="24">
+                    </a>
+
+                    <a href="https://www.instagram.com/veterinariotarazona?igsh=MTJzczBqc21tcm9iZA==" target="_blank"
+                        rel="noopener noreferrer" aria-label="Instagram de Clínica Veterinaria Tarazona"
+                        style="display:inline-block;vertical-align:middle;">
+                        <img src="assets/icons/instagram.svg" alt="Instagram" width="24" height="24">
+                    </a>
+
+                </div>
+            </div>
+            <div class="footer-fg-col">
+                <div class="footer-fg-ubicacion">
+                    <strong>Ubicación</strong><br>
+                    Camino Giralda 93 A<br>
+                    Urbanización Tarazona<br>
+                    41309 Sevilla
+                </div>
+            </div>
+            <div class="footer-fg-col">
+                <div class="footer-fg-contacto">
+                    <strong>WhatsApp</strong><br>
+                    <a href="https://wa.me/34636696696" target="_blank" rel="noopener"
+                        style="color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">
+                        <img src="assets/icons/whatsapp.svg" alt="WhatsApp" width="20" height="20"> 636 696 696
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer-fg-legal">
+            <span>&copy; 2025 Tarazona. Todos los derechos reservados.</span>
+            <span style="padding-left:16px;padding-right:16px;display:inline-block;">
+                <a href="aviso-legal.html" target="_blank" rel="noopener noreferrer">Aviso legal</a> |
+                <a href="politica-privacidad.html" target="_blank" rel="noopener noreferrer">Política de privacidad</a> |
+                <a href="politica-cookies.html" target="_blank" rel="noopener noreferrer">Cookies</a>
+            </span>
+        </div>
+    </footer>
+    <!-- Banner cookies -->
+    <div id="banner-cookies" class="banner-cookies" role="region" aria-label="Aviso de cookies">
+    <span>Este sitio utiliza cookies solo con fines funcionales y de análisis. <a href="politica-cookies.html"
+        style="color:var(--color-accent);text-decoration:underline;">Más información</a></span>
+        <button id="btn-cookies" aria-label="Cerrar aviso de cookies">Cerrar</button>
+    </div>
+    <script src="js/main.js" defer></script>
+    <a href="https://wa.me/34636696696" class="whatsapp-float" target="_blank" rel="noopener"
+        aria-label="WhatsApp Tarazona">
+        <img src="assets/icons/whatsapp-white.svg" alt="WhatsApp" />
+    </a>
+</body>
+
+</html>
