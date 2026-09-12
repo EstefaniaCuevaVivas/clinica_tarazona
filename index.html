@@ -4,200 +4,662 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="canonical" href="/index.html">
-  <title>Clínica Veterinaria Tarazona | Cuidamos de tu mascota en Sevilla</title>
+  <link rel="canonical" href="https://www.veterinariotarazona.com/">
+  <title>Clínica Veterinaria Tarazona | Veterinaria en Sevilla</title>
   <meta name="description"
-    content="Clínica Veterinaria Tarazona en Sevilla. Servicios veterinarios integrales, urgencias 24h, equipo profesional y atención personalizada para tu mascota.">
-  <meta property="og:title" content="Clínica Veterinaria Tarazona">
-  <meta property="og:description"
-    content="Cuidamos de tu mascota con los mejores profesionales y tecnología avanzada. Urgencias 24h en Sevilla.">
+    content="Clínica Veterinaria Tarazona en Sevilla. Servicios veterinarios integrales, atención de urgencias con clínica colaboradora y trato personalizado para tu mascota.">
+  
+  <!-- Open Graph / Redes Sociales -->
+  <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.clinicatarazona.com/">
-  <meta property="og:image" content="assets/img/og-image.webp">
-  <link rel="icon" href="assets/icons/favicon.ico">
+  <meta property="og:title" content="Clínica Veterinaria Tarazona | Tu clínica veterinaria en Sevilla">
+  <meta property="og:description"
+    content="Cuidamos de tu mascota con ciencia, ética y cariño. Servicios veterinarios integrales en Sevilla, con derivación a clínica colaboradora en urgencias.">
+  <meta property="og:url" content="https://www.veterinariotarazona.com/">
+  <meta property="og:site_name" content="Clínica Veterinaria Tarazona">
+  <meta property="og:image" content="https://www.veterinariotarazona.com/assets/img/Depositphotos_675974166_L.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon y Estilos -->
+  <link rel="icon" href="assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/whatsapp-float.css">
   <link rel="stylesheet" href="css/responsive-extra.css">
-  <script type="application/ld+json">{
+
+  <!-- Schema.org Datos Estructurados -->
+  <script type="application/ld+json">
+  {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "VeterinaryCare",
     "name": "Clínica Veterinaria Tarazona",
-    "image": "https://www.clinicatarazona.com/assets/img/og-image.webp",
-    "@id": "https://www.clinicatarazona.com/",
-    "url": "https://www.clinicatarazona.com/",
-    "telephone": "+34 636 696 696",
+    "image": "https://www.veterinariotarazona.com/assets/img/Depositphotos_675974166_L.jpg",
+    "@id": "https://www.veterinariotarazona.com/",
+    "url": "https://www.veterinariotarazona.com/",
+    "telephone": "+34636696696",
+    "priceRange": "€€",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Cam. Giralda, 93A, 41309 San José de la Rinconada, Sevilla",
+      "streetAddress": "Camino Giralda 93A, Urbanización Tarazona",
       "addressLocality": "Sevilla",
       "postalCode": "41309",
       "addressCountry": "ES"
     },
-    "openingHours": "Mo-Fr 09:00-20:00, Sa 10:00-14:00",
     "geo": {
       "@type": "GeoCoordinates",
       "latitude": 37.5381,
       "longitude": -5.9806
     },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "09:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Friday"],
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    ],
     "sameAs": [
-    "https://www.facebook.com/share/1BNmr8z2Je/",
-    "https://www.instagram.com/veterinariotarazona?igsh=MTJzczBqc21tcm9iZA=="
+      "https://www.facebook.com/share/1BNmr8z2Je/",
+      "https://www.instagram.com/veterinariotarazona?igsh=MTJzczBqc21tcm9iZA=="
     ]
-  }</script>
+  }
+  </script>
 </head>
 
 <body>
-  <!-- Navbar -->
-  <header class="header navbar navbar-azul" role="banner">
+  <!-- Enlace accesible de salto al contenido -->
+  <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+  <!-- Barra Superior de Contacto Rápido (Top Bar Estilo Kato) -->
+  <div class="topbar">
+    <div class="container topbar-container">
+      <div class="topbar-location">
+        <svg xmlns="http://www.w3.org/2000/svg" height="16" viewBox="0 -960 960 960" width="16">
+          <path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 280q110-97 165-188.5T700-560q0-100-66-166t-154-66q-88 0-154 66t-66 166q0 80 55 171.5T480-200Z"/>
+        </svg>
+        <span>Tu clínica veterinaria en Sevilla · Urb. Tarazona</span>
+      </div>
+      <div class="topbar-actions">
+        <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Veterinaria+Tarazona+Camino+Giralda+93A+San+Jos%C3%A9+de+la+Rinconada+Sevilla" target="_blank" rel="noopener noreferrer" class="topbar-btn">
+          <span>¿Cómo llegar?</span>
+        </a>
+        <a href="tel:+34636696696" class="topbar-btn topbar-btn-phone">
+          <span>📞 LLÁMANOS: 636 696 696</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Menú de Navegación Sticky (Estilo Kato) -->
+  <header class="header" role="banner">
     <div class="container navbar-container">
-      <a href="index.html" class="navbar-logo" aria-label="Inicio Clínica Veterinaria Tarazona">
-        <img src="assets/img/logo clinica.jpg" alt="Logo Clínica Veterinaria Tarazona" width="90" height="90"
-          class="logo-img">
+      <a href="./" class="navbar-logo" aria-label="Inicio Clínica Veterinaria Tarazona">
+        <img src="assets/img/logo clinica.jpg" alt="Logo Clínica Veterinaria Tarazona" width="70" height="70">
+        <div class="navbar-brand-text">
+          <span class="navbar-brand-title">Veterinaria Tarazona</span>
+          <span class="navbar-brand-subtitle">Cuidado & Salud Animal</span>
+        </div>
       </a>
-      <nav aria-label="Menú principal" class="navbar-menu">
-        <button id="hamburger" class="hamburger" aria-label="Abrir menú" aria-controls="navbar-nav"
-          aria-expanded="false">☰</button>
-        <ul id="navbar-nav" class="navbar-nav navbar-nav-center">
-          <li><a href="index.html" class="active" aria-current="page">La clínica</a></li>
-          <li><a href="servicios.html">Servicios e instalaciones</a></li>
-          <li><a href="precios.html">Precios</a></li>
-          <li><a href="plan-clientes.html">Plan Clientes</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+
+      <!-- Botón menú hamburguesa para móviles -->
+      <button id="hamburger" class="hamburger" aria-label="Abrir menú de navegación" aria-controls="navbar-nav" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+          <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+        </svg>
+      </button>
+
+      <!-- Lista de enlaces de navegación -->
+      <nav aria-label="Menú principal">
+        <ul id="navbar-nav" class="navbar-nav">
+          <li><a href="./" class="nav-link active" aria-current="page">La clínica</a></li>
+          <li><a href="servicios" class="nav-link">Servicios e instalaciones</a></li>
+          <li><a href="precios" class="nav-link">Precios</a></li>
+          <li><a href="plan-clientes" class="nav-link">Plan Clientes</a></li>
+          <li><a href="contacto" class="nav-link nav-link-cta">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
+
+  <!-- Contenido Principal -->
   <main class="main" id="main-content">
-    <section class="hero-fg seccion-bg-azul" style="padding-bottom:0;">
-      <div class="container" style="max-width:1200px; margin:0 auto;">
-        <h1 class="titulo-principal" style="margin-bottom:0.5rem;text-align:left;">Clínica Veterinaria Tarazona</h1>
-        <p class="subtitulo" style="text-align:left;">Cuidamos a tu mascota con ciencia, ética y mucho cariño</p>
 
-        <!-- CAMBIO: añade width/height para reservar espacio (evita CLS) -->
-        <img src="assets/img/Depositphotos_675974166_L.jpg" alt="Perros y gatos" width="1600" height="900"
-          style="display:block;width:100%;max-width:100vw;height:auto;margin:0 auto 2.5rem auto;object-fit:cover;border-radius:0;">
+    <!-- 1. HERO SECTION (Estilo Kato con onda SVG y presentación de impacto) -->
+    <section class="hero-kato" aria-label="Sección de bienvenida">
+      <div class="container">
+        <div class="hero-kato-grid">
+          <div class="hero-kato-content" data-aos="fade-right">
+            <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;margin-bottom:0.75rem;">
+              <span class="badge-pill badge-pill-orange">Cuidamos de sus vidas</span>
+              <span class="badge-pill" style="background:#DCFCE7;color:#15803D;font-weight:700;border:1px solid #86EFAC;">🚗 Servicio a Domicilio</span>
+            </div>
+            <h1 class="hero-kato-title">Clínica Veterinaria Tarazona</h1>
+            <p class="hero-kato-subtitle">Cuidamos a tu mascota con ciencia, ética y mucho cariño en Sevilla.</p>
+            <p class="hero-kato-desc">Combinamos experiencia médica, equipamiento de vanguardia en clínica y <strong>atención veterinaria a domicilio</strong> para que tu mascota reciba la mejor atención sin estrés.</p>
+            <div class="hero-kato-actions">
+              <a href="contacto" class="btn btn-secondary btn-lg">¡Visítanos!</a>
+              <a href="https://wa.me/34636696696?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20una%20visita%20veterinaria%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg" style="border-color:#16A34A;color:#15803D;">🚗 Cita a Domicilio</a>
+            </div>
+          </div>
+
+          <div class="hero-kato-image-wrap" data-aos="fade-left">
+            <img src="assets/img/Depositphotos_675974166_L.jpg" alt="Perros y gatos atendidos con cariño en Clínica Veterinaria Tarazona" width="640" height="420" fetchpriority="high">
+            <div class="hero-kato-floating-badge" style="display:flex;align-items:center;gap:0.75rem;">
+              <div class="badge-icon" style="background:#DCFCE7;color:#16A34A;font-size:1.4rem;">🚗</div>
+              <div class="badge-text">
+                <span style="color:#15803D;font-weight:800;font-size:0.95rem;">Servicio a Domicilio</span><br>
+                <small style="color:var(--color-text-body);font-weight:600;">¡Vamos a tu casa en Tarazona!</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divisor de Onda SVG Inferior (Kato Wave) -->
+      <div class="shape-divider shape-divider-bottom" aria-hidden="true">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+          <path class="shape-divider-fill-white" d="M0,0 C150,90 350,-40 500,45 C650,130 900,10 1200,40 L1200,120 L0,120 Z"></path>
+        </svg>
       </div>
     </section>
-    <section class="filosofia-fg seccion-bg-blanco">
-      <div class="container" style="max-width:900px;margin:0 auto 3.5rem auto;padding-top:48px;padding-bottom:48px;">
-        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;">
-          <h2 class="titulo-seccion"
-            style="color:#F45D00;font-size:1.5rem;margin-bottom:1.2rem;text-align:center;width:100%;">Nuestra filosofía
+
+    <!-- 2. SECCIÓN FILOSOFÍA Y UBICACIÓN (Estilo Kato) -->
+    <section class="section section-bg-white" aria-labelledby="filosofia-title">
+      <div class="container container-narrow">
+        <div class="filosofia-card" data-aos="fade-up">
+          <span class="badge-pill badge-pill-blue">Nuestra Filosofía</span>
+          <h2 id="filosofia-title" style="margin-bottom:1.25rem;">Cuidar a tu mascota como a un miembro de la familia</h2>
+          <p style="font-size:1.1rem;color:var(--color-text-body);margin-bottom:1.5rem;line-height:1.75;">
+            Nacemos con una idea sencilla: cuidar a tu mascota como si fuera de nuestra propia familia. Combinamos experiencia clínica, protocolos actualizados y un trato humano y cercano para ofrecer prevención, diagnóstico y tratamiento adaptados a cada caso. Nos gusta explicar, resolver dudas y acompañarte en cada decisión con total transparencia y respeto por su bienestar.
+          </p>
+          
+          <div class="location-snippet-card">
+            <div class="location-snippet-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+              </svg>
+            </div>
+            <div>
+              <strong style="color:var(--color-primary-dark);font-family:var(--font-heading);font-size:1.05rem;">📍 ¿Dónde estamos?</strong><br>
+              <span style="color:var(--color-text-body);font-size:0.95rem;">Camino Giralda 93A, Urbanización Tarazona, 41309 Sevilla · Teléfono: <a href="tel:+34636696696" style="font-weight:700;">636 696 696</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.5. SECCIÓN VÍDEO TOUR DE LA CLÍNICA (Visita Virtual sin sonido y en bucle) -->
+    <section class="section section-bg-white" style="padding-top:1.5rem;padding-bottom:3.5rem;" aria-labelledby="tour-title">
+      <div class="container">
+        <div class="video-tour-card" data-aos="fade-up">
+          
+          <!-- Reproductor de Vídeo (Estilo Reel/Móvil) sin sonido, autoplay y loop -->
+          <div class="video-tour-player-wrap">
+            <span class="video-tour-badge">
+              <span class="video-tour-badge-dot" aria-hidden="true"></span>
+              <span>Tour por la clínica</span>
+            </span>
+
+            <video id="videoClinica" autoplay muted loop playsinline preload="metadata" poster="assets/img/entrada_clinica.webp">
+              <source src="assets/img/video_clinica.mp4" type="video/mp4">
+              Tu navegador no soporta la reproducción de video HTML5.
+            </video>
+          </div>
+
+          <!-- Contenido y Explicación del Recorrido -->
+          <div class="video-tour-content">
+            <span class="badge-pill badge-pill-blue">Visita Virtual</span>
+            <h2 id="tour-title" style="margin-bottom:0.75rem;color:var(--color-primary-dark);font-size:clamp(1.6rem, 2.5vw, 2.1rem);">Pasea por nuestras instalaciones</h2>
+            <p style="color:var(--color-text-body);font-size:1.05rem;line-height:1.7;margin-bottom:1rem;">
+              Te abrimos las puertas de nuestro centro en la Urbanización Tarazona. Un recorrido en vídeo por cada una de las áreas donde cuidamos la salud de tu mascota con la mejor tecnología médica y un trato cercano:
+            </p>
+
+            <ul class="video-tour-steps">
+              <li class="video-tour-step-item">
+                <div class="video-tour-step-icon">1</div>
+                <div>
+                  <strong style="color:var(--color-primary-dark);display:block;font-size:1rem;">Recepción y Tienda Especializada</strong>
+                  <span style="color:var(--color-text-body);font-size:0.92rem;">Entrada luminosa con alimentación de gama veterinaria y asesoramiento personalizado.</span>
+                </div>
+              </li>
+              <li class="video-tour-step-item">
+                <div class="video-tour-step-icon">2</div>
+                <div>
+                  <strong style="color:var(--color-primary-dark);display:block;font-size:1rem;">Sala de Consulta y Diagnóstico Radiológico</strong>
+                  <span style="color:var(--color-text-body);font-size:0.92rem;">Exploración física detallada y equipo de rayos X de alta resolución para diagnósticos rápidos.</span>
+                </div>
+              </li>
+              <li class="video-tour-step-item">
+                <div class="video-tour-step-icon">3</div>
+                <div>
+                  <strong style="color:var(--color-primary-dark);display:block;font-size:1rem;">Laboratorio Propio y Quirófano Monitorizado</strong>
+                  <span style="color:var(--color-text-body);font-size:0.92rem;">Analíticas sanguíneas inmediatas y quirófano equipado con anestesia monitorizada y máxima seguridad.</span>
+                </div>
+              </li>
+              <li class="video-tour-step-item">
+                <div class="video-tour-step-icon">4</div>
+                <div>
+                  <strong style="color:var(--color-primary-dark);display:block;font-size:1rem;">Sala de Hospitalización y Recuperación</strong>
+                  <span style="color:var(--color-text-body);font-size:0.92rem;">Boxes acondicionados para supervisión postquirúrgica y cuidados continuados en calma.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+              <a href="servicios" class="btn btn-primary">Ver todos los servicios</a>
+              <a href="contacto" class="btn btn-outline">¡Ven a conocernos!</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.8. SECCIÓN SERVICIO VETERINARIO A DOMICILIO (Diseño de Texto Completo y Equilibrado) -->
+    <section class="section-domicilio-text" aria-labelledby="domicilio-title">
+      <div class="container">
+        
+        <!-- Cabecera de la Sección -->
+        <div class="domicilio-header" data-aos="fade-up">
+          <span class="badge-pill badge-pill-orange">🚗 Nuestro Gran Diferencial</span>
+          <h2 id="domicilio-title" class="domicilio-header-title">
+            Atención veterinaria sin estrés, directamente en tu salón
           </h2>
-          <p style="font-size:1.1rem;color:#0B2447;width:90%;max-width:900px;text-align:center;margin:0 auto;">Nacemos
-            con una idea sencilla: cuidar a tu mascota como si fuera de la familia. Por eso combinamos experiencia
-            clínica, protocolos actualizados y un trato cercano para ofrecer prevención, diagnóstico y tratamiento
-            adaptados a cada caso. Nos gusta explicar, resolver dudas y acompañarte en cada decisión, siempre con
-            transparencia y respeto por su bienestar.</p>
+          <p class="domicilio-header-desc">
+            Sabemos que trasladar a una mascota asustadiza, de edad avanzada o convaleciente puede ser una experiencia difícil. Por eso nos desplazamos a tu domicilio con todo el equipamiento clínico necesario para que reciba la mejor atención médica en su entorno de mayor confianza y calma.
+          </p>
         </div>
-      </div>
-    </section>
-    <section class="origen-fg seccion-bg-azul">
-      <div class="container" style="max-width:900px;margin:0 auto 3.5rem auto;">
-        <div class="origen-fg-grid responsive-grid">
-          <div class="origen-fg-img" style="display:flex;align-items:center;justify-content:center;">
 
-            <!-- CAMBIO: width/height para reservar espacio -->
-            <img src="assets/img/imagen-inicio.jpeg" alt="Veterinario revisando mascota" width="320" height="420"
-              style="width:100%;max-width:320px;min-width: 300px; border-radius:12px;">
-          </div>
-          <div>
-            <h2 class="titulo-seccion" style="color:#F45D00;font-size:1.5rem;margin-bottom:1.2rem;text-align:left;">
-              Origen</h2>
-
-            <!-- CAMBIO: eliminado min-width:600px (provocaba desbordes en móvil) -->
-            <p style="font-size:1.1rem;color:#0B2447;max-width:480px;">Con la intención de ofrecer el mejor servicio a
-              las familias y sus mascotas, nace Clínica Veterinaria Tarazona, un centro pensado para cubrir sus
-              necesidades en cada etapa: prevención, diagnóstico y tratamiento. Cuando decimos “nuestros animales”,
-              hablamos de un compromiso real: atención profesional, trato individualizado, información clara y mucho
-              cariño. Queremos que te sientas acompañado, que confíes en nuestro equipo y que tu mascota esté siempre en
-              las mejores manos.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="compromiso-fg seccion-bg-blanco">
-      <div class="container" style="max-width:900px;margin:0 auto 3.5rem auto;">
-        <div class="compromiso-fg-grid responsive-grid">
-          <div>
-            <h2 class="titulo-seccion" style="color:#F45D00;font-size:1.5rem;margin-bottom:1.2rem;text-align:left;">
-              Compromiso</h2>
-            <p style="font-size:1.1rem;color:#0B2447;max-width:480px;">La salud de tu mascota merece lo mejor. Por eso,
-              en Clínica Veterinaria Tarazona contamos con un equipo en formación continua y unas instalaciones
-              equipadas para dar respuesta rápida y eficaz a cualquier situación. Creemos en la medicina preventiva como
-              la mejor inversión en bienestar, y en una atención integral que une profesionalidad, innovación y cariño.
+        <!-- Grid de 3 Columnas que Ocupa Todo el Ancho -->
+        <div class="domicilio-features-grid" data-aos="fade-up">
+          
+          <!-- Pilar 1: Cero Estrés -->
+          <div class="domicilio-feature-card">
+            <div class="domicilio-card-icon" aria-hidden="true">🏡</div>
+            <h3 class="domicilio-card-title">Cero estrés ni transporte</h3>
+            <p class="domicilio-card-text">
+              La alternativa más tranquila para felinos, perros con dolores articulares o animales que sufren ansiedad en el coche y el transportín. Todo en su entorno seguro.
             </p>
           </div>
-          <div class="compromiso-fg-img" style="display:flex;align-items:center;justify-content:center;">
 
-            <!-- CAMBIO: width/height para reservar espacio -->
-            <img src="assets/img/imagen-inicio-dos.jpeg" alt="Veterinaria atendiendo mascota" width="320" height="420"
-              style="width:100%;max-width:320px;border-radius:12px;margin-top:48px;margin-bottom:48px;">
+          <!-- Pilar 2: Medicina Preventiva -->
+          <div class="domicilio-feature-card">
+            <div class="domicilio-card-icon" aria-hidden="true">🩺</div>
+            <h3 class="domicilio-card-title">Medicina preventiva y chequeos</h3>
+            <p class="domicilio-card-text">
+              Vacunación anual, implantación de microchip, desparasitaciones, curas periódicas y control continuo de patologías crónicas sin esperas de salas clínicas.
+            </p>
+          </div>
+
+          <!-- Pilar 3: Cercanía y Horario -->
+          <div class="domicilio-feature-card">
+            <div class="domicilio-card-icon" aria-hidden="true">📍</div>
+            <h3 class="domicilio-card-title">Cercanía y flexibilidad</h3>
+            <p class="domicilio-card-text">
+              Tarifa de desplazamiento incluida para vecinos de la Urbanización Tarazona y cobertura cercana en Sevilla. Coordinamos la visita adaptada a tu horario.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Barra Inferior Destacada -->
+        <div class="domicilio-footer-callout" data-aos="fade-up">
+          <span>✨</span>
+          <span>Desplazamiento sin coste adicional para residentes de la <strong>Urbanización Tarazona</strong>.</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 3. SECCIÓN 3 TARJETAS DESTACADAS (Estilo Kato Cards) -->
+    <section class="section section-bg-subtle" aria-labelledby="features-title">
+      <div class="container">
+        <div style="text-align:center;max-width:700px;margin:0 auto 3.5rem;" data-aos="fade-up">
+          <span class="badge-pill badge-pill-orange">Nuestros Pilares</span>
+          <h2 id="features-title" style="margin-bottom:0.75rem;">Todo lo que tu mascota necesita en un solo lugar</h2>
+          <p style="color:var(--color-text-muted);font-size:1.05rem;">Compromiso, tecnología médica y atención continuada para su máxima salud y tranquilidad.</p>
+        </div>
+
+        <div class="kato-cards-grid">
+          <!-- Tarjeta 1: Servicios Veterinarios -->
+          <div class="kato-feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="kato-card-icon-wrap" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+              </svg>
+            </div>
+            <h3 class="kato-card-title">Servicios Veterinarios</h3>
+            <p class="kato-card-desc">Cubrimos todas las necesidades de salud: medicina preventiva, consultas, quirófano, rayos X, ecografías, analíticas y hospitalización con atención personalizada.</p>
+            <a href="servicios" class="btn btn-outline btn-sm">Ver servicios</a>
+          </div>
+
+          <!-- Tarjeta 2: Contacto & Urgencias -->
+          <div class="kato-feature-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="kato-card-icon-wrap" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--color-secondary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <h3 class="kato-card-title">Contacto y Derivación a Urgencias</h3>
+            <p class="kato-card-desc">Gestionamos tus consultas y citas con rapidez por teléfono y WhatsApp. Si tu mascota necesita atención urgente fuera de nuestro horario, te orientamos y derivamos a nuestra clínica colaboradora de urgencias.</p>
+            <a href="contacto" class="btn btn-primary btn-sm">Pedir cita</a>
+          </div>
+
+          <!-- Tarjeta 3: Plan Clientes -->
+          <div class="kato-feature-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="kato-card-icon-wrap" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3 class="kato-card-title">Plan Clientes / Socios</h3>
+            <p class="kato-card-desc">Ahorra en el cuidado de tus mascotas: 50% en consultas, 20% en cirugías y analíticas, y 10% en productos y alimentación con nuestra cuota anual familiar.</p>
+            <a href="plan-clientes" class="btn btn-outline btn-sm">Ver ventajas</a>
           </div>
         </div>
       </div>
     </section>
+
+    <!-- 4. SECCIÓN EQUIPO & INSTALACIONES (Estilo Kato Multidisciplinar) -->
+    <section class="section section-bg-white" aria-labelledby="equipo-title">
+      <div class="container">
+        
+        <!-- Encabezado de Equipo -->
+        <div style="text-align:center;max-width:800px;margin:0 auto 3rem;" data-aos="fade-up">
+          <span class="badge-pill badge-pill-blue">Nuestro Equipo Humano</span>
+          <h2 id="equipo-title" style="margin-bottom:1rem;">Profesionales con vocación y trato cercano</h2>
+          <p style="color:var(--color-text-body);font-size:1.1rem;line-height:1.7;">
+            En nuestra clínica veterinaria contamos con un equipo multidisciplinar que combina experiencia médica, continua actualización científica y, sobre todo, una auténtica pasión por el cuidado y la salud de cada animal.
+          </p>
+        </div>
+
+        <!-- Tarjetas del Personal / Trabajadores -->
+        <div class="team-cards-grid" style="margin-bottom:4.5rem;" data-aos="fade-up">
+          
+          <!-- Miembro 1: Veterinario -->
+          <div class="team-member-card">
+            <div class="team-member-img-wrap">
+              <img src="assets/img/veterinario.webp" alt="Veterinario Colegiado en Clínica Veterinaria Tarazona" width="400" height="350" loading="lazy">
+            </div>
+            <div class="team-member-body">
+              <span class="team-member-badge">Dirección Médica</span>
+              <h3 class="team-member-name">Veterinario Colegiado</h3>
+              <span class="team-member-role">Medicina Interna & Cirugía</span>
+              <p class="team-member-desc">Atención médica integral, diagnóstico certero, intervenciones quirúrgicas y seguimiento clínico cercano para la tranquilidad de tu familia.</p>
+            </div>
+          </div>
+
+          <!-- Miembro 2: Auxiliar Técnico -->
+          <div class="team-member-card">
+            <div class="team-member-img-wrap">
+              <img src="assets/img/auxiliar.webp" alt="Auxiliar Técnico Veterinario en Tarazona" width="400" height="350" loading="lazy">
+            </div>
+            <div class="team-member-body">
+              <span class="team-member-badge">Cuidados & Soporte</span>
+              <h3 class="team-member-name">Auxiliar Técnico Veterinario</h3>
+              <span class="team-member-role">Asistencia Quirúrgica & Hospitalización</span>
+              <p class="team-member-desc">Supervisión constante en sala de recuperación, gestión de analíticas rápidas y trato cariñoso para que las mascotas se sientan como en casa.</p>
+            </div>
+          </div>
+
+          <!-- Miembro 3: Equipo Completo -->
+          <div class="team-member-card">
+            <div class="team-member-img-wrap">
+              <img src="assets/img/trabajadores.webp" alt="Equipo multidisciplinar de Clínica Veterinaria Tarazona" width="400" height="350" loading="lazy">
+            </div>
+            <div class="team-member-body">
+              <span class="team-member-badge">Cuidado Integral</span>
+              <h3 class="team-member-name">Equipo Tarazona</h3>
+              <span class="team-member-role">Atención & Bienestar Animal</span>
+              <p class="team-member-desc">Trabajo conjunto y coordinado para brindarte soluciones diagnósticas, medicina preventiva, peluquería higiénica y el mejor asesoramiento.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Sub-sección de Instalaciones -->
+        <div style="text-align:center;max-width:750px;margin:0 auto 2.5rem;" data-aos="fade-up">
+          <span class="badge-pill badge-pill-orange">Tecnología y Espacios</span>
+          <h3 style="font-family:var(--font-heading);font-size:1.85rem;color:var(--color-primary-dark);margin-top:0.5rem;margin-bottom:0.75rem;">Nuestras Instalaciones</h3>
+          <p style="color:var(--color-text-muted);font-size:1.05rem;">Espacios diseñados para minimizar el estrés de tu mascota y equipados con tecnología médica moderna.</p>
+        </div>
+
+        <!-- Galería de 3 Imágenes de Instalaciones -->
+        <div class="team-gallery-grid" data-aos="fade-up">
+          <div class="gallery-card">
+            <img src="assets/img/consulta.webp" alt="Consulta veterinaria personalizada en Tarazona" width="400" height="300" loading="lazy">
+            <div class="gallery-card-caption">Consultas y Diagnóstico</div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/img/quirofano_clinica.webp" alt="Quirófano moderno y equipado para cirugía veterinaria" width="400" height="300" loading="lazy">
+            <div class="gallery-card-caption">Quirófano y Cirugía</div>
+          </div>
+          <div class="gallery-card">
+            <img src="assets/img/hospitalizacion.webp" alt="Sala de hospitalización y boxes de recuperación" width="400" height="300" loading="lazy">
+            <div class="gallery-card-caption">Hospitalización y Recuperación</div>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:2.5rem;" data-aos="fade-up">
+          <a href="servicios" class="btn btn-primary">Conoce todos nuestros servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECCIÓN RESEÑAS Y TESTIMONIOS (Clínica Veterinaria Tarazona) -->
+    <section class="section section-bg-subtle" aria-labelledby="testimonios-title">
+      <div class="container">
+        <div style="text-align:center;max-width:700px;margin:0 auto 3rem;" data-aos="fade-up">
+          <span class="badge-pill badge-pill-orange">Valoración de 4.8 ★ en Google</span>
+          <h2 id="testimonios-title" style="margin-bottom:0.75rem;">Opiniones de nuestros clientes</h2>
+          <p style="color:var(--color-text-muted);font-size:1.05rem;">La confianza de las familias de Tarazona y Sevilla que ponen la salud de sus mascotas en nuestras manos.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Reseña 1 -->
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-header">
+              <div class="testimonial-author">Loli R.</div>
+              <div class="star-rating" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+            </div>
+            <p class="testimonial-text">"Llevamos más de 15 años confiando a Javier el cuidado de nuestros animales. Un gran profesional, con enorme vocación y calidad humana insuperable. Siempre dispuesto a ayudar y explicarlo todo con calma."</p>
+          </div>
+
+          <!-- Reseña 2 -->
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-header">
+              <div class="testimonial-author">Manuel Sánchez</div>
+              <div class="star-rating" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+            </div>
+            <p class="testimonial-text">"Excelente veterinario en Tarazona. Trato inmejorable con los animales y máxima dedicación. En situaciones complicadas nunca se rinde y siempre busca la mejor solución para nuestras mascotas."</p>
+          </div>
+
+          <!-- Reseña 3 -->
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial-header">
+              <div class="testimonial-author">Rocío G.</div>
+              <div class="star-rating" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+            </div>
+            <p class="testimonial-text">"La mejor clínica veterinaria de la zona. Javier es un profesional de diez, honesto, súper cariñoso con los peludos y muy atento en todos los seguimientos. Da una tranquilidad enorme."</p>
+          </div>
+
+          <!-- Reseña 4 -->
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="testimonial-header">
+              <div class="testimonial-author">Antonio M.</div>
+              <div class="star-rating" aria-label="Calificación 5 de 5 estrellas">★★★★★</div>
+            </div>
+            <p class="testimonial-text">"Gran atención, rapidez y profesionalidad. Se nota el cariño y la entrega que tienen con los animales. Instalaciones muy limpias y un trato cercano inmejorable en la urbanización."</p>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:3rem;" data-aos="fade-up">
+          <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Veterinaria+Tarazona+Camino+Giralda+93A+San+Jos%C3%A9+de+la+Rinconada+Sevilla" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <span>⭐ Ver todas las reseñas de Clínica Tarazona en Google</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECCIÓN UBICACIÓN EN MAPA (Estilo Kato con Tarjeta Flotante) -->
+    <section class="section section-bg-white" style="padding-bottom:0;" aria-labelledby="mapa-title">
+      <div class="container">
+        <div style="text-align:center;max-width:700px;margin:0 auto 2.5rem;" data-aos="fade-up">
+          <span class="badge-pill badge-pill-blue">Encuéntranos Fácilmente</span>
+          <h2 id="mapa-title" style="margin-bottom:0.75rem;">¿Dónde está la clínica?</h2>
+          <p style="color:var(--color-text-muted);font-size:1.05rem;">Ubicada en una zona tranquila de la Urbanización Tarazona con aparcamiento cómodo y sin esperas.</p>
+        </div>
+      </div>
+
+      <div class="map-container-wrap" data-aos="fade-up">
+        <iframe title="Ubicación de Clínica Veterinaria Tarazona en Google Maps"
+          src="https://www.google.com/maps?q=Cl%C3%ADnica+Veterinaria+Tarazona,+Camino+Giralda+93A,+41309+San+Jos%C3%A9+de+la+Rinconada,+Sevilla&output=embed"
+          width="100%" height="480" style="border:0;display:block;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        <!-- Tarjeta Flotante sobre el mapa -->
+        <div class="map-floating-card">
+          <div class="map-floating-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" height="22" viewBox="0 -960 960 960" width="22" fill="#FFFFFF">
+              <path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 280q110-97 165-188.5T700-560q0-100-66-166t-154-66q-88 0-154 66t-66 166q0 80 55 171.5T480-200Z"/>
+            </svg>
+          </div>
+          <div class="map-floating-text">
+            <strong>Clínica Veterinaria Tarazona</strong><br>
+            <span>Camino Giralda 93A, 41309 Sevilla</span><br>
+            <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Veterinaria+Tarazona+Camino+Giralda+93A+San+Jos%C3%A9+de+la+Rinconada+Sevilla" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary);font-size:0.85rem;font-weight:700;display:inline-block;margin-top:0.35rem;">
+              Abrir en Google Maps &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
-  <!-- Footer -->
-  <footer class="footer footer-azul" role="contentinfo">
-    <div class="container footer-fg">
-      <div class="footer-fg-col">
-        <div class="footer-fg-social">
-          <strong>Puedes encontrarnos en</strong><br>
-          <a href="https://www.facebook.com/share/1BNmr8z2Je/" target="_blank" rel="noopener noreferrer"
-            aria-label="Facebook de Clínica Veterinaria Tarazona"
-            style="display:inline-block;margin-right:12px;vertical-align:middle;">
-            <img src="assets/icons/facebook.svg" alt="Facebook" width="24" height="24">
-          </a>
 
+  <!-- Footer Global (Estilo Kato con Azul Profundo y Secciones Claras) -->
+  <footer class="footer-kato" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Columna 1: Info Clínica -->
+        <div>
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.25rem;">
+            <img src="assets/img/logo clinica.jpg" alt="Logo Clínica Veterinaria Tarazona" width="60" height="60" style="border-radius:8px;">
+            <span style="font-family:var(--font-heading);font-size:1.25rem;font-weight:800;color:#FFFFFF;">Veterinaria Tarazona</span>
+          </div>
+          <p class="footer-desc">Tu clínica veterinaria de confianza en Sevilla. Servicios integrales, medicina preventiva, diagnóstico avanzado y atención médica de calidad para tus mascotas.</p>
+          <div class="footer-social-links">
+            <a href="https://www.facebook.com/share/1BNmr8z2Je/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Facebook de Clínica Veterinaria Tarazona">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/veterinariotarazona?igsh=MTJzczBqc21tcm9iZA==" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="Instagram de Clínica Veterinaria Tarazona">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+          </div>
+        </div>
 
-          <a href="https://www.instagram.com/veterinariotarazona?igsh=MTJzczBqc21tcm9iZA==" target="_blank"
-            rel="noopener noreferrer" aria-label="Instagram de Clínica Veterinaria Tarazona"
-            style="display:inline-block;vertical-align:middle;">
-            <img src="assets/icons/instagram.svg" alt="Instagram" width="24" height="24">
-          </a>
+        <!-- Columna 2: Ubicación y Teléfono -->
+        <div>
+          <h3 class="footer-col-title">Contacto y Ubicación</h3>
+          <ul class="footer-info-list">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" height="18" viewBox="0 -960 960 960" width="18">
+                <path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 280q110-97 165-188.5T700-560q0-100-66-166t-154-66q-88 0-154 66t-66 166q0 80 55 171.5T480-200Z"/>
+              </svg>
+              <span>Camino Giralda 93A, Urb. Tarazona, 41309 Sevilla</span>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" height="18" viewBox="0 -960 960 960" width="18">
+                <path d="M798-120q-125 0-247-54.5T329-329Q229-429 174.5-551T120-798q0-18 12-30t30-12h162q14 0 25 9.5t13 22.5l26 140q2 16-1 27t-11 19l-97 98q20 37 47.5 71t58.5 61q27 27 61 54.5t71 47.5l98-98q8-8 20-11.5t26-1.5l140 26q13 2 22.5 13t9.5 25v162q0 18-12 30t-30 12Z"/>
+              </svg>
+              <a href="tel:+34636696696">636 696 696</a>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" height="18" viewBox="0 -960 960 960" width="18">
+                <path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200Z"/>
+              </svg>
+              <a href="mailto:clinica@veterinariotarazona.com">clinica@veterinariotarazona.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Horarios -->
+        <div>
+          <h3 class="footer-col-title">Horario de Atención</h3>
+          <ul class="footer-info-list" style="display:block;">
+            <li style="margin-bottom:0.6rem;">
+              <div>
+                <strong style="color:#FFFFFF;display:block;">Lunes a Jueves:</strong>
+                <span>Mañanas: 9:00h a 14:30h<br>Tardes: 17:00h a 20:00h</span>
+              </div>
+            </li>
+            <li style="margin-bottom:0.6rem;">
+              <div>
+                <strong style="color:#FFFFFF;display:block;">Viernes:</strong>
+                <span>9:00h a 14:00h</span>
+              </div>
+            </li>
+            <li>
+              <div>
+                <strong style="color:var(--color-secondary);display:block;">Urgencias:</strong>
+                <span>Derivación a clínica colaboradora</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Enlaces Rápidos -->
+        <div>
+          <h3 class="footer-col-title">Acceso Directo</h3>
+          <ul class="footer-info-list" style="display:block;">
+            <li style="margin-bottom:0.5rem;"><a href="./">La clínica</a></li>
+            <li style="margin-bottom:0.5rem;"><a href="servicios">Servicios e instalaciones</a></li>
+            <li style="margin-bottom:0.5rem;"><a href="precios">Precios y tarifas</a></li>
+            <li style="margin-bottom:0.5rem;"><a href="plan-clientes">Plan de Socios</a></li>
+            <li><a href="contacto">Contacto y Citas</a></li>
+          </ul>
         </div>
       </div>
-      <div class="footer-fg-col">
-        <div class="footer-fg-ubicacion">
-          <strong>Ubicación</strong><br>
-          Camino Giralda 93 A<br>
-          Urbanización Tarazona<br>
-          41309 Sevilla
-        </div>
+
+      <!-- Subfooter Legal -->
+      <div class="footer-bottom">
+        <span>&copy; 2026 Clínica Veterinaria Tarazona. Todos los derechos reservados.</span>
+        <ul class="footer-legal-nav">
+          <li><a href="aviso-legal">Aviso Legal</a></li>
+          <li><a href="politica-cookies">Política de Cookies</a></li>
+          <li><a href="politica-privacidad">Política de Privacidad</a></li>
+        </ul>
       </div>
-      <div class="footer-fg-col">
-        <div class="footer-fg-contacto">
-          <strong>WhatsApp</strong><br>
-          <a href="https://wa.me/34636696696" target="_blank" rel="noopener"
-            style="color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;">
-            <img src="assets/icons/whatsapp.svg" alt="WhatsApp" width="20" height="20"> 636 696 696
-          </a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-fg-legal">
-      <span>&copy; 2025 Tarazona. Todos los derechos reservados.</span>
-      <span style="padding-left:16px;padding-right:16px;display:inline-block;">
-  <a href="aviso-legal.html" target="_blank" rel="noopener noreferrer">Aviso legal</a> |
-  <a href="politica-privacidad.html" target="_blank" rel="noopener noreferrer">Política de privacidad</a> |
-  <a href="politica-cookies.html" target="_blank" rel="noopener noreferrer">Cookies</a>
-      </span>
     </div>
   </footer>
-  <!-- Banner cookies -->
-  <!-- CAMBIO: empieza oculto (clase .hide) para no empujar el layout -->
+
+  <!-- Banner de Cookies Accesible -->
   <div id="banner-cookies" class="banner-cookies hide" role="region" aria-label="Aviso de cookies">
-    <span>Este sitio utiliza cookies solo con fines funcionales y de análisis. <a href="politica-cookies.html"
-        style="color:var(--color-accent);text-decoration:underline;">Más información</a></span>
-    <button id="btn-cookies" aria-label="Cerrar aviso de cookies">Cerrar</button>
+    <span>Este sitio web utiliza cookies técnicas para garantizar su correcto funcionamiento. Puedes consultar nuestra <a href="politica-cookies">política de cookies</a>.</span>
+    <button id="btn-cookies" class="btn-cookies" aria-label="Aceptar y cerrar aviso de cookies">Aceptar</button>
   </div>
-  <a href="https://wa.me/34636696696" class="whatsapp-float" target="_blank" rel="noopener"
-    aria-label="WhatsApp Tarazona">
-    <img src="assets/icons/whatsapp-white.svg" alt="WhatsApp" />
-  </a>
+
+  <!-- Botón Flotante de WhatsApp con Tooltip Estilo Kato (NUNCA ELIMINAR) -->
+  <div class="whatsapp-float-wrap">
+    <div class="whatsapp-tooltip" aria-hidden="true">
+      <span>💬 ¿Necesitas ayuda? Escríbenos</span>
+    </div>
+    <a href="https://wa.me/34636696696" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp con Clínica Veterinaria Tarazona al 636696696">
+      <img src="assets/icons/whatsapp-white.svg" alt="Icono de WhatsApp" width="34" height="34">
+    </a>
+  </div>
+
+  <!-- JavaScript -->
   <script src="js/main.js" defer></script>
 </body>
 

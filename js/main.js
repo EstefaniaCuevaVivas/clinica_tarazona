@@ -1,192 +1,269 @@
+/**
+ * MAIN.JS - Interactividad, Animaciones de Scroll (AOS), Navegación y Accesibilidad
+ * Clínica Veterinaria Tarazona
+ */
+
 document.addEventListener('DOMContentLoaded', function () {
+  'use strict';
+
+  /* ==========================================================================
+     1. OBSERVEDOR DE SCROLL / ANIMACIONES ESTILO KATO (AOS)
+     ========================================================================== */
+  const animatedElements = document.querySelectorAll('[data-aos]');
+  
+  if ('IntersectionObserver' in window) {
+    const animationObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('aos-animate');
+          // Desconectar una vez animado si data-aos-once no es falso
+          if (entry.target.getAttribute('data-aos-once') !== 'false') {
+            observer.unobserve(entry.target);
+          }
+        } else if (entry.target.getAttribute('data-aos-once') === 'false') {
+          entry.target.classList.remove('aos-animate');
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '0px 0px -50px 0px',
+      threshold: 0.12
+    });
+
+    animatedElements.forEach(el => animationObserver.observe(el));
+  } else {
+    // Fallback si no hay soporte para IntersectionObserver
+    animatedElements.forEach(el => el.classList.add('aos-animate'));
+  }
+
+  /* ==========================================================================
+     2. MENÚ MÓVIL RESPONSIVO Y ACCESIBLE
+     ========================================================================== */
+  const hamburger = document.getElementById('hamburger');
+  const nav = document.getElementById('navbar-nav');
+  let backdrop = document.querySelector('.nav-backdrop');
+
+  if (!backdrop && nav) {
+    backdrop = document.createElement('div');
+    backdrop.className = 'nav-backdrop';
+    backdrop.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(backdrop);
+  }
+
+  function toggleMenu(open) {
+    if (!hamburger || !nav) return;
+    const isOpen = typeof open === 'boolean' ? open : !nav.classList.contains('open');
+    nav.classList.toggle('open', isOpen);
+    if (backdrop) backdrop.classList.toggle('open', isOpen);
+    hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  }
+
+  if (hamburger && nav) {
+    hamburger.addEventListener('click', () => toggleMenu());
+    if (backdrop) backdrop.addEventListener('click', () => toggleMenu(false));
+
+    // Cerrar con Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        toggleMenu(false);
+        hamburger.focus();
+      }
+    });
+
+    // Cerrar al hacer clic en un enlace del menú en móvil
+    // Solo cerramos para anclas de la misma página (#hash).
+    // Para links a otras páginas el navegador ya recarga y el menú empieza cerrado.
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href') || '';
+        // Es un hash del mismo documento si empieza con # o si es la misma página + #
+        const isSamePage = href.startsWith('#') || (href.includes('#') && href.split('#')[0] === window.location.pathname.split('/').pop());
+        if (window.innerWidth < 961 && isSamePage) {
+          toggleMenu(false);
+        }
+        // Para links a otras páginas: dejamos que el navegador navegue sin interferencia
+      });
+    });
+  }
+
+  /* ==========================================================================
+     3. HEADER STICKY CON SOMBRA DINÁMICA AL HACER SCROLL
+     ========================================================================== */
+  const header = document.querySelector('.header');
+  if (header) {
+    const handleScroll = () => {
+      if (window.scrollY > 20) {
+        header.classList.add('is-scrolled');
+      } else {
+        header.classList.remove('is-scrolled');
+      }
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+  }
+
+  /* ==========================================================================
+     4. MODALES (Precios, Servicios y Agradecimiento)
+     ========================================================================== */
   function abrirModal(id) {
-    document.getElementById(id).classList.add('open');
-    document.getElementById(id).setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
+    const modal = document.getElementById(id);
+    if (modal) {
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      const focusable = modal.querySelector('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
+      if (focusable) focusable.focus();
+    }
   }
+
   function cerrarModal(id) {
-    document.getElementById(id).classList.remove('open');
-    document.getElementById(id).setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
+    const modal = document.getElementById(id);
+    if (modal) {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
   }
-  // Abrir modales al hacer clic en las imágenes
+
+  // Gatillos de apertura
   const btnClinicos = document.getElementById('btn-modal-clinicos');
   const btnPeluqueria = document.getElementById('btn-modal-peluqueria');
   const btnUrgencias = document.getElementById('btn-modal-urgencias');
-  if (btnClinicos) {
-    btnClinicos.addEventListener('click', () => abrirModal('modal-clinicos'));
-    btnClinicos.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') abrirModal('modal-clinicos'); });
-  }
-  if (btnPeluqueria) {
-    btnPeluqueria.addEventListener('click', () => abrirModal('modal-peluqueria'));
-    btnPeluqueria.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') abrirModal('modal-peluqueria'); });
-  }
-  if (btnUrgencias) {
-    btnUrgencias.addEventListener('click', () => abrirModal('modal-urgencias'));
-    btnUrgencias.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') abrirModal('modal-urgencias'); });
-  }
-  // Cerrar modales
-  document.getElementById('cerrar-modal-clinicos')?.addEventListener('click', () => cerrarModal('modal-clinicos'));
-  document.getElementById('cerrar-modal-peluqueria')?.addEventListener('click', () => cerrarModal('modal-peluqueria'));
-  document.getElementById('cerrar-modal-urgencias')?.addEventListener('click', () => cerrarModal('modal-urgencias'));
-  // Cerrar modal con Escape
-  document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-      ['modal-clinicos','modal-peluqueria','modal-urgencias'].forEach(id => cerrarModal(id));
-    }
-  });
-  // Cerrar modal al hacer clic fuera del contenido
-  ['modal-clinicos','modal-peluqueria','modal-urgencias'].forEach(id => {
-    const modal = document.getElementById(id);
-    if (modal) {
-      modal.addEventListener('click', function(e) {
-        if (e.target === modal) cerrarModal(id);
-      });
-    }
-  });
-});
-// Menú hamburguesa accesible
-const hamburger = document.getElementById('hamburger');
-const nav = document.getElementById('navbar-nav');
-if (hamburger && nav) {
-  hamburger.addEventListener('click', () => {
-    nav.classList.toggle('open');
-    hamburger.setAttribute('aria-expanded', nav.classList.contains('open'));
-  });
-}
-// Cerrar menú al navegar (móvil)
-document.querySelectorAll('.navbar-nav a').forEach(link => {
-  link.addEventListener('click', () => {
-    if (window.innerWidth < 801 && nav.classList.contains('open')) {
-      nav.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-    }
-  });
-});
-// Banner cookies
-const cookiesBanner = document.getElementById('banner-cookies');
-const cookiesBtn = document.getElementById('btn-cookies');
-if (cookiesBanner && cookiesBtn) {
-  cookiesBtn.addEventListener('click', () => {
-    cookiesBanner.classList.add('hide');
-    localStorage.setItem('cookiesAccepted', '1');
-  });
-  if (localStorage.getItem('cookiesAccepted')) {
-    cookiesBanner.classList.add('hide');
-  }
-}
-// Slider testimonios
-const slider = document.querySelector('.slider');
-if (slider) {
-  const track = slider.querySelector('.slider-track');
-  const slides = slider.querySelectorAll('.slider-slide');
-  const dots = slider.querySelectorAll('.slider-dot');
-  let idx = 0;
-  function showSlide(i) {
-    idx = i;
-    track.style.transform = `translateX(-${i * 100}%)`;
-    dots.forEach((d, j) => d.classList.toggle('active', j === i));
-  }
-  dots.forEach((dot, i) => {
-    dot.addEventListener('click', () => showSlide(i));
-  });
-  showSlide(0);
-}
-// Validación y envío simulado del formulario de contacto
-const form = document.getElementById('form-contacto');
-if (form) {
-  form.addEventListener('submit', function(e) {
-    e.preventDefault();
-    let valid = true;
-    form.querySelectorAll('.error').forEach(el => el.textContent = '');
-    const nombre = form.nombre.value.trim();
-    const email = form.email.value.trim();
-    const tel = form.telefono.value.trim();
-    const motivo = form.motivo.value;
-    const mensaje = form.mensaje.value.trim();
-    const fecha = form.fecha.value;
-    const rgpd = form.rgpd.checked;
-    if (!nombre) {
-      valid = false;
-      form.querySelector('.error-nombre').textContent = 'Por favor, introduce tu nombre.';
-    }
-    if (!email || !/^\S+@\S+\.\S+$/.test(email)) {
-      valid = false;
-      form.querySelector('.error-email').textContent = 'Introduce un email válido.';
-    }
-    if (!tel || !/^\d{9}$/.test(tel)) {
-      valid = false;
-      form.querySelector('.error-telefono').textContent = 'Introduce un teléfono válido (9 dígitos).';
-    }
-    if (!motivo) {
-      valid = false;
-      form.querySelector('.error-motivo').textContent = 'Selecciona un motivo.';
-    }
-    if (!mensaje) {
-      valid = false;
-      form.querySelector('.error-mensaje').textContent = 'Escribe tu mensaje.';
-    }
-    if (!fecha) {
-      valid = false;
-      form.querySelector('.error-fecha').textContent = 'Selecciona una fecha.';
-    }
-    if (!rgpd) {
-      valid = false;
-      form.querySelector('.error-rgpd').textContent = 'Debes aceptar la política de privacidad.';
-    }
-    if (valid) {
-      document.getElementById('modal-gracias').classList.add('open');
-      form.reset();
-    }
-  });
-  document.getElementById('cerrar-modal').addEventListener('click', function() {
-    document.getElementById('modal-gracias').classList.remove('open');
-  });
-}
 
-// Acordeón accesible para precios (Laboratorio y Documentación)
-document.addEventListener('DOMContentLoaded', function () {
+  if (btnClinicos) btnClinicos.addEventListener('click', () => abrirModal('modal-clinicos'));
+  if (btnPeluqueria) btnPeluqueria.addEventListener('click', () => abrirModal('modal-peluqueria'));
+  if (btnUrgencias) btnUrgencias.addEventListener('click', () => abrirModal('modal-urgencias'));
+
+  // Botones de cierre
+  document.querySelectorAll('.btn-cerrar-modal, [data-close-modal]').forEach(btn => {
+    btn.addEventListener('click', function () {
+      const modal = this.closest('.modal');
+      if (modal) cerrarModal(modal.id);
+    });
+  });
+
+  // Cerrar al pulsar fondo del modal
+  document.querySelectorAll('.modal').forEach(modal => {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) cerrarModal(modal.id);
+    });
+  });
+
+  // Cerrar modales con Escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal.open').forEach(modal => cerrarModal(modal.id));
+    }
+  });
+
+  /* ==========================================================================
+     5. ACORDEONES ACCESIBLES
+     ========================================================================== */
   const acordeonBtns = document.querySelectorAll('.acordeon-titulo');
   acordeonBtns.forEach(boton => {
     boton.addEventListener('click', function () {
-      const panel = document.getElementById(boton.getAttribute('aria-controls'));
-      const acordeon = boton.closest('.acordeon');
-      const abierto = boton.getAttribute('aria-expanded') === 'true';
-      if (abierto) {
-        boton.setAttribute('aria-expanded', 'false');
-        const icon = boton.querySelector('.acordeon-simbolo, .acordeon-icono');
-        if (icon) icon.textContent = '+';
-        if (panel) panel.hidden = true;
+      const acordeon = this.closest('.acordeon');
+      const panelId = this.getAttribute('aria-controls');
+      const panel = document.getElementById(panelId);
+      const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+      if (isExpanded) {
+        this.setAttribute('aria-expanded', 'false');
         if (acordeon) acordeon.classList.remove('is-open');
+        if (panel) panel.hidden = true;
       } else {
-        boton.setAttribute('aria-expanded', 'true');
-        const icon = boton.querySelector('.acordeon-simbolo, .acordeon-icono');
-        if (icon) icon.textContent = '–';
-        if (panel) { panel.hidden = false; panel.focus && panel.focus(); }
+        this.setAttribute('aria-expanded', 'true');
         if (acordeon) acordeon.classList.add('is-open');
+        if (panel) panel.hidden = false;
       }
     });
-    // Accesibilidad: abrir/cerrar con Enter/Espacio
+
+    // Teclas de flecha para navegar entre acordeones
     boton.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        boton.click();
-      }
-      // Flechas: navegar entre acordeones
       if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
         e.preventDefault();
-        let next = boton.parentElement.nextElementSibling;
-        while (next && !next.querySelector('.acordeon-titulo')) next = next.nextElementSibling;
-        const nextBtn = next ? next.querySelector('.acordeon-titulo') : acordeonBtns[0];
-        if (nextBtn) nextBtn.focus();
-      }
-      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+        const next = this.closest('.acordeon')?.nextElementSibling?.querySelector('.acordeon-titulo');
+        if (next) next.focus();
+      } else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
         e.preventDefault();
-        let prev = boton.parentElement.previousElementSibling;
-        while (prev && !prev.querySelector('.acordeon-titulo')) prev = prev.previousElementSibling;
-        const prevBtn = prev ? prev.querySelector('.acordeon-titulo') : acordeonBtns[acordeonBtns.length - 1];
-        if (prevBtn) prevBtn.focus();
+        const prev = this.closest('.acordeon')?.previousElementSibling?.querySelector('.acordeon-titulo');
+        if (prev) prev.focus();
       }
     });
   });
+
+  /* ==========================================================================
+     6. FORMULARIO DE CONTACTO
+     ========================================================================== */
+  const contactForm = document.getElementById('form-contacto');
+  if (contactForm) {
+    contactForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      let isValid = true;
+
+      // Limpiar errores
+      contactForm.querySelectorAll('.error-text').forEach(el => el.textContent = '');
+
+      const nombre = contactForm.nombre ? contactForm.nombre.value.trim() : '';
+      const email = contactForm.email ? contactForm.email.value.trim() : '';
+      const tel = contactForm.telefono ? contactForm.telefono.value.trim() : '';
+      const mensaje = contactForm.mensaje ? contactForm.mensaje.value.trim() : '';
+      const rgpd = contactForm.rgpd ? contactForm.rgpd.checked : true;
+
+      if (!nombre) {
+        isValid = false;
+        const err = contactForm.querySelector('.error-nombre');
+        if (err) err.textContent = 'Por favor, indícanos tu nombre.';
+      }
+
+      if (!email || !/^\S+@\S+\.\S+$/.test(email)) {
+        isValid = false;
+        const err = contactForm.querySelector('.error-email');
+        if (err) err.textContent = 'Introduce una dirección de email válida.';
+      }
+
+      if (!tel || !/^\d{9}$/.test(tel.replace(/\s+/g, ''))) {
+        isValid = false;
+        const err = contactForm.querySelector('.error-telefono');
+        if (err) err.textContent = 'Introduce un teléfono de contacto válido (9 dígitos).';
+      }
+
+      if (!mensaje) {
+        isValid = false;
+        const err = contactForm.querySelector('.error-mensaje');
+        if (err) err.textContent = 'Por favor, describe en qué podemos ayudarte.';
+      }
+
+      if (!rgpd) {
+        isValid = false;
+        const err = contactForm.querySelector('.error-rgpd');
+        if (err) err.textContent = 'Debes aceptar la política de privacidad.';
+      }
+
+      if (isValid) {
+        abrirModal('modal-gracias');
+        contactForm.reset();
+      }
+    });
+  }
+
+  /* ==========================================================================
+     7. BANNER DE COOKIES
+     ========================================================================== */
+  const cookiesBanner = document.getElementById('banner-cookies');
+  const cookiesBtn = document.getElementById('btn-cookies');
+
+  if (cookiesBanner && cookiesBtn) {
+    if (localStorage.getItem('tarazona_cookies_accepted') === 'true') {
+      cookiesBanner.classList.add('hide');
+    } else {
+      cookiesBanner.classList.remove('hide');
+    }
+
+    cookiesBtn.addEventListener('click', () => {
+      cookiesBanner.classList.add('hide');
+      localStorage.setItem('tarazona_cookies_accepted', 'true');
+    });
+  }
 });
